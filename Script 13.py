@@ -66,7 +66,7 @@ def main():
             print("enter yes or no.")
             loyaltyanswer = input("are you a loyalty member say yes or no: ")
         loyalty = loyaltyanswer == "yes"
-        movieexperience, totalbeforediscountsandhst, discount, hst, total = calculationsfortotal(totalbeforediscountsandhst, numoftickets, Loyaltymembership=loyalty)
+        movieexperience, totalbeforediscountsandhst, discount, hst, total = calculationsfortotal(totalbeforediscountsandhst, numoftickets, loyaltymembership=loyalty)
         display_receipt(name, movietitle, movieexperience, numoftickets,totalbeforediscountsandhst, discount, hst, total)
         anotherone = input("will another customer book after this entry say yes or no: ")
         while anotherone != "yes" and anotherone != "no":
